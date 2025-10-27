@@ -8,5 +8,5 @@
      [:h1.text.lg "Counter"]
      [:div.flex.gap-4.items-center
       [:div "Number is 0"]
-      [:button.btn "Count!"]]]))
+      [:button.btn "Count!!"]]]))
 
