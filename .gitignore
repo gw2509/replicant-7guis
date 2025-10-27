@@ -1,0 +1,13 @@
+resources/public/js
+.DS_Store
+*.iml
+/.idea/
+/.cpcache/
+/.nrepl-port
+/.clj-kondo/
+/replicant.jar
+/node_modules/
+/out/
+/package-lock.json
+/package.json
+/.shadow-cljs/
