@@ -1,4 +1,5 @@
 resources/public/js
+resources/public/styles.css
 .DS_Store
 *.iml
 /.idea/
